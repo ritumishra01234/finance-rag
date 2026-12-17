@@ -1,0 +1,11 @@
+question,expected,source
+What was Acme's total revenue in FY2025?,"4,820",sample_acme_fy2025.md
+What was net profit after tax?,612,sample_acme_fy2025.md
+What was the EBITDA margin?,19.8,sample_acme_fy2025.md
+What final dividend per share was recommended?,14,sample_acme_fy2025.md
+What was the debt-to-equity ratio?,0.38,sample_acme_fy2025.md
+What share of revenue came from the top five customers?,41,sample_acme_fy2025.md
+What were total borrowings?,"1,135",sample_acme_fy2025.md
+What was FY2024 revenue?,"4,288",sample_acme_fy2025.md
+Who is the company's auditor?,couldn't find,
+What was headcount in FY2025?,couldn't find,
